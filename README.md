@@ -1,5 +1,14 @@
 # Lưu web theo chủ đề - V1.0.1
 
+Tiện ích Chrome giúp lưu, phân loại và mở lại các website/tab quan trọng theo từng chủ đề.
+
+## Link tải tiện ích
+
+👉 Tải tại Chrome Web Store:  
+https://chromewebstore.google.com/detail/luu-web-theo-chu-de/ID_EXTENSION
+
+# Lưu web theo chủ đề - V1.0.1
+
 **Lưu web theo chủ đề** là Chrome Extension giúp lưu các website quan trọng vào từng chủ đề tự đặt tên, sau đó mở lại nhanh khi cần học tập, làm việc hoặc nghiên cứu.
 
 ## Điểm mới trong V1.0.1
