@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lưu web theo chủ đề</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app" aria-label="Lưu web theo chủ đề">
+    <header class="app-header">
+      <div class="brand">
+        <img src="icons/icon32.png" alt="" width="32" height="32">
+        <div>
+          <h1>Lưu web theo chủ đề</h1>
+          <p id="syncStatusText">Lưu, phân loại và mở lại nhanh các website cần thiết.</p>
+        </div>
+      </div>
+      <button id="openOptionsBtn" class="icon-button" type="button" title="Mở trang tùy chọn" aria-label="Mở trang tùy chọn">⚙</button>
+    </header>
+
+    <section class="panel current-panel" aria-labelledby="currentTabHeading">
+      <div class="section-title-row">
+        <h2 id="currentTabHeading">Trang đang mở</h2>
+        <span id="currentStatus" class="status-pill">Đang kiểm tra</span>
+      </div>
+      <div class="current-tab-card">
+        <img id="currentFavicon" class="current-favicon" src="icons/icon32.png" alt="" width="32" height="32">
+        <div class="current-info">
+          <div class="tab-title" id="currentTitle">Đang tải tiêu đề...</div>
+          <div class="tab-url" id="currentUrl">Đang tải URL...</div>
+        </div>
+      </div>
+
+      <form id="saveForm" class="save-form" autocomplete="off">
+        <label for="topicSelect">Chọn chủ đề</label>
+        <select id="topicSelect" name="topicSelect"></select>
+
+        <label for="newTopicInput">Hoặc tạo chủ đề mới</label>
+        <div class="inline-row">
+          <input id="newTopicInput" name="newTopicInput" type="text" maxlength="60" placeholder="Ví dụ: Học lập trình, Công việc...">
+          <button id="quickCreateTopicBtn" class="secondary-button" type="button">Tạo</button>
+        </div>
+
+        <label for="noteInput">Ghi chú ngắn</label>
+        <textarea id="noteInput" name="noteInput" maxlength="300" rows="2" placeholder="Ví dụ: Tài liệu cần đọc lại, trang tham khảo quan trọng..."></textarea>
+
+        <button id="saveCurrentBtn" class="primary-button" type="submit">Lưu trang này</button>
+        <button id="saveWorkspaceBtn" class="secondary-button workspace-button" type="button" title="Lưu toàn bộ tab đang mở thành một workspace">Lưu workspace hiện tại</button>
+      </form>
+    </section>
+
+    <div id="messageBox" class="message" role="status" aria-live="polite" hidden></div>
+
+    <section class="search-section" aria-label="Tìm kiếm website đã lưu">
+      <input id="searchInput" type="search" placeholder="Tìm theo chủ đề, workspace, tiêu đề hoặc URL..." autocomplete="off">
+    </section>
+
+    <section class="topics-section" aria-labelledby="topicsHeading">
+      <div class="section-title-row">
+        <h2 id="topicsHeading">Website đã lưu</h2>
+        <span id="totalCounter" class="counter">0 website</span>
+      </div>
+      <div id="topicsContainer" class="topics-container"></div>
+    </section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

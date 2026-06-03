@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tùy chọn - Lưu web theo chủ đề</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="options-page">
+    <header class="hero">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="" width="48" height="48">
+        <div>
+          <h1>Tùy chọn dữ liệu</h1>
+          <p>Backup, khôi phục và đồng bộ dữ liệu cho Lưu web theo chủ đề.</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="overviewHeading">
+      <div class="card-title-row">
+        <h2 id="overviewHeading">Tổng quan</h2>
+        <span id="storageModeBadge" class="mode-badge">Local</span>
+      </div>
+      <div id="stats" class="stats-grid">
+        <div class="stat-box"><strong>0</strong><span>Chủ đề</span></div>
+        <div class="stat-box"><strong>0</strong><span>Website</span></div>
+        <div class="stat-box"><strong>0</strong><span>Đã ghim</span></div>
+        <div class="stat-box"><strong>0</strong><span>Workspace</span></div>
+      </div>
+    </section>
+
+    <div id="messageBox" class="message" role="status" aria-live="polite" hidden></div>
+
+    <section class="card" aria-labelledby="syncHeading">
+      <div class="card-title-row">
+        <div>
+          <h2 id="syncHeading">Đồng bộ Chrome Sync</h2>
+          <p class="muted">Bật để đồng bộ dữ liệu qua tài khoản Chrome trên các máy dùng cùng trình duyệt.</p>
+        </div>
+        <button id="toggleSyncBtn" class="secondary-button" type="button">Bật Sync</button>
+      </div>
+      <div class="sync-note">
+        <strong>Lưu ý:</strong> Sync phù hợp với dữ liệu vừa và nhỏ. Nếu dữ liệu lớn, hãy dùng thêm xuất file JSON để backup chắc chắn.
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="backupHeading">
+      <h2 id="backupHeading">Backup dữ liệu JSON</h2>
+      <p class="muted">Xuất file JSON để tự sao lưu, hoặc nhập lại khi chuyển máy. File nhập sẽ được kiểm tra trước khi ghi đè.</p>
+
+      <div class="actions-grid">
+        <button id="exportBtn" class="primary-button" type="button">Xuất dữ liệu JSON</button>
+
+        <label class="file-button" for="importFile">Nhập dữ liệu JSON</label>
+        <input id="importFile" type="file" accept="application/json,.json">
+
+        <button id="clearDataBtn" class="danger-button" type="button">Xóa toàn bộ dữ liệu</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="localBackupHeading">
+      <h2 id="localBackupHeading">Backup nhanh trong máy</h2>
+      <p class="muted">Tạo snapshot nội bộ trước khi nhập dữ liệu hoặc thay đổi lớn. Extension giữ tối đa 5 bản backup gần nhất.</p>
+      <div class="actions-grid two-cols">
+        <button id="createSnapshotBtn" class="secondary-button" type="button">Tạo backup nội bộ</button>
+        <button id="restoreSnapshotBtn" class="secondary-button" type="button">Khôi phục backup mới nhất</button>
+      </div>
+      <div id="snapshotList" class="snapshot-list"></div>
+    </section>
+
+    <section class="card" aria-labelledby="guideHeading">
+      <h2 id="guideHeading">Lưu ý khi nhập dữ liệu</h2>
+      <ul class="guide-list">
+        <li>File nhập phải là JSON có cấu trúc <code>{ "topics": [...] }</code>.</li>
+        <li>Tên chủ đề không được rỗng hoặc trùng nhau.</li>
+        <li>Mỗi website phải có URL hợp lệ bắt đầu bằng <code>http://</code> hoặc <code>https://</code>.</li>
+        <li>Nếu file lỗi, extension sẽ không ghi đè dữ liệu cũ.</li>
+      </ul>
+    </section>
+
+    <section class="card developer-card" aria-labelledby="developerHeading">
+      <h2 id="developerHeading">Thông tin nhà phát triển</h2>
+      <div class="developer-content">
+        <div class="developer-row">
+          <span>Nhà phát triển</span>
+          <strong>Tài Trần</strong>
+        </div>
+        <div class="developer-row">
+          <span>Email góp ý</span>
+          <a class="mail-link" href="mailto:Taitran73888@gmail.com?subject=G%C3%B3p%20%C3%BD%20Extension%20L%C6%B0u%20web%20theo%20ch%E1%BB%A7%20%C4%91%E1%BB%81">Taitran73888@gmail.com</a>
+        </div>
+      </div>
+      <p class="developer-note">Hãy góp ý qua email để tôi phát triển extension ngày càng tốt hơn. Bạn cũng có thể gợi ý thêm chức năng cần thiết, tôi sẽ cân nhắc cập nhật ở bản tiếp theo.</p>
+    </section>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

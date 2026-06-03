@@ -1,0 +1,12 @@
+Chính sách quyền riêng tư - Lưu web theo chủ đề
+
+Extension Lưu web theo chủ đề chỉ lưu dữ liệu phục vụ chức năng chính của tiện ích, bao gồm chủ đề, website đã lưu, ghi chú, trạng thái ghim, workspace và dữ liệu backup nội bộ.
+
+Dữ liệu mặc định được lưu trên máy người dùng bằng chrome.storage.local. Nếu người dùng bật tùy chọn Chrome Sync, dữ liệu có thể được lưu bằng chrome.storage.sync để đồng bộ qua tài khoản Chrome của chính người dùng.
+
+Extension không thu thập dữ liệu cá nhân cho nhà phát triển.
+Extension không gửi dữ liệu lên máy chủ riêng.
+Extension không bán, chia sẻ hoặc chuyển giao dữ liệu cho bên thứ ba.
+Extension không có quảng cáo, tracking hoặc mã theo dõi hành vi người dùng.
+
+Người dùng có thể xuất dữ liệu ra file JSON, nhập dữ liệu từ file JSON hoặc xóa toàn bộ dữ liệu bất kỳ lúc nào trong trang tùy chọn của extension.
